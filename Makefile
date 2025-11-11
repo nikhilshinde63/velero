@@ -419,7 +419,7 @@ verify-modules: modules
 	fi
 
 
-ci: verify-modules verify all test
+ci: verify-modules verify all-build test
 
 
 changelog:
